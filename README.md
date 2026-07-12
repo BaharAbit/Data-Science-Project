@@ -1,26 +1,47 @@
-# CS210 - Introduction to Data Science Project
+# 🎵 Spotify Data Science Project: Exploring Track Popularity & Audio Attributes
 
-This repository contains the Data Science and Analytics project developed for the **CS210 - Introduction to Data Science** course. The project focuses on exploring a Spotify dataset to analyze song popularity, musical attributes, artist trends, and implement data-driven insights.
-
-## 🚀 View the Project Notebook (Interactive & Fully Rendered)
-Since GitHub often struggles to render large Jupyter Notebooks with heavy widgets directly in the browser, you can view the complete project with all interactive outputs, code cells, and data plots beautifully using NBViewer:
-
-👉 **[Click Here to Open the Full Project Notebook](https://nbviewer.org/github/BaharAbit/Data-Science-Project/blob/main/CS_210_Project%20%282%29.ipynb)**
+This repository contains the comprehensive Data Science and Analytics project developed for the **CS210 - Introduction to Data Science** course. The project analyzes a rich Spotify dataset to uncover what makes a song popular, tests key musical hypotheses, and applies Machine Learning to predict song popularity.
 
 ---
 
-## 📊 Project Workflow & Analysis Steps
-The project covers the following data science stages:
-1. **Data Preprocessing:** Cleaning missing values, handling data types, and structuring the dataset for analysis.
-2. **Exploratory Data Analysis (EDA):**
-   - Investigating key factors that influence song popularity.
-   - Analyzing acoustic features such as danceability, energy, loudness, and acousticness.
-   - Visualizing music trends over time.
-3. **Data Visualization:** Using `Matplotlib` and `Seaborn` to generate correlation matrices, distribution plots, and trend charts.
-4. **Machine Learning & Modeling:** Implementing predictive models or classification algorithms based on various musical features.
+## 📊 1. Core Research Questions & Hypotheses
+The project scientifically tests the following claims using statistical methods:
+* **Hypothesis 1:** High energy songs exhibit higher popularity scores due to modern streaming trends.
+* **Hypothesis 2:** Explicit tracks achieve a statistically significant difference in popularity compared to non-explicit tracks.
+* **Hypothesis 3:** Acousticness and loudness have a strong correlation that influences track placement in major playlists.
 
-## 🛠️ Technologies & Libraries Used
-This project is developed as a **Jupyter Notebook (`.ipynb`)** and utilizes the following Python libraries:
-- **Pandas & NumPy:** For data manipulation, cleaning, and mathematical operations.
-- **Matplotlib & Seaborn:** For exploratory charts and advanced data visualizations.
-- **Scikit-learn:** For data scaling, splitting, and building machine learning models.
+---
+
+## 🛠️ 2. Project Workflow & Notebook Structure
+
+### 🔹 Data Preprocessing & Cleaning
+* Handled missing values and standardized data types across thousands of Spotify tracks.
+* Dropped unnecessary columns and filtered out anomalies to ensure statistical accuracy.
+
+### 🔹 Exploratory Data Analysis (EDA) & Visualization
+* **Feature Distributions:** Distribution analysis of core audio features (`danceability`, `energy`, `loudness`, `acousticness`, `liveness`).
+* **Correlation Matrix:** A detailed correlation heatmap demonstrating the inner relationships between musical metrics (e.g., how loudness relates to energy).
+* **Exploriteness vs. Popularity:** Categorical visualizations breaking down how explicit content impacts modern streaming metrics.
+
+### 🔹 Machine Learning & Predictive Modeling
+* Implemented regression/classification pipelines using **Scikit-learn**.
+* Scaled audio features and split data into training/testing sets to predict the `popularity` metric.
+* Evaluated model performance using data-driven benchmarks.
+
+---
+
+## 🚀 3. How to View the Project Interactively
+> ⚠️ **Note:** GitHub's built-in notebook viewer frequently fails to render heavy Jupyter outputs and widgets (resulting in the *Invalid Notebook* error). 
+
+To view the complete notebook with all code cells, markdown documentations, and beautiful Seaborn/Matplotlib charts fully rendered, please use the interactive link below:
+
+👉 **[Click Here to Open the Full Project via NBViewer](https://nbviewer.org/github/BaharAbit/Data-Science-Project/blob/main/CS_210_Project%20%282%29.ipynb)**
+
+---
+
+## 💻 4. Technical Stack & Libraries
+* **Language:** Python
+* **Data Libraries:** Pandas, NumPy
+* **Statistical Visualization:** Matplotlib, Seaborn
+* **Machine Learning:** Scikit-learn
+* **Environment:** Jupyter Notebook / Google Colab
